@@ -19,7 +19,7 @@ AGNOSTOS is the computational interpretation of our [conceptual framework](https
 
 <div class="img_container" style="width:60%; margin:2em auto;">
 
-<img src="/images/concept.png" width="80%">
+<img src="images/concept.png" width="80%">
 
 The conceptual framework
 </div>
