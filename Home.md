@@ -21,7 +21,8 @@ AGNOSTOS is the computational interpretation of our [conceptual framework](https
 
 <img src="images/concept.png" width="80%">
 
-The conceptual framework
+*The conceptual framework*
+
 </div>
 
 We have created four main categories to partition the coding sequence space:
@@ -40,9 +41,10 @@ These categories are thought to be dynamic and clusters can be moved from one to
 
 <div class="img_container" style="width:60%; margin:2em auto;">
 
-<img src="/images/unkn_fig1.png" width="80%">
+<img src="images/unkn_fig1.png" width="80%">
 
-The computational workflow
+*The computational workflow*
+
 </div>
 
 
@@ -98,9 +100,10 @@ The workflow is based on Snakemake for the easy processing of large datasets in 
 
 <div class="img_container" style="width:60%; margin:2em auto;">
 
-<img src="/images/new_scheme_iceberg.png" width="90%">
+<img src="images/new_scheme_iceberg.png" width="90%">
 
-AGNOSTOS analytical environment (https://doi.org/10.1101/2021.06.07.447314)
+*AGNOSTOS analytical environment* (https://doi.org/10.1101/2021.06.07.447314)
+
 </div>
 
 The **DB-creation** module creates a gene cluster database, and validates and partitions the gene clusters (GCs) in the main functional categories.
@@ -166,9 +169,10 @@ The **DB-creation module** starts from a set of genomic/metagenomic contigs in f
 
 <div class="img_container" style="width:60%; margin:2em auto;">
 
-<img src="/images/creation.png" width="90%">
+<img src="images/creation.png" width="90%">
 
-DB-creation module
+*DB-creation module*
+
 </div>
 
 To run the module:
@@ -195,9 +199,10 @@ The main benefit here, besides scalability, is that no data is left behind and i
 
 <div class="img_container" style="width:60%; margin:2em auto;">
 
-<img src="/images/update.png" width="90%">
+<img src="images/update.png" width="90%">
 
-DB-update module
+*DB-update module*
+
 </div>
 
 
