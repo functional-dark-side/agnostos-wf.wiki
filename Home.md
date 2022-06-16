@@ -162,7 +162,7 @@ NB: In case you have separate files for each contig or gene prediction, please c
 
 
 
-##### DB-CREATION
+#### DB-CREATION
 
 The **DB-creation module** starts from a set of genomic/metagenomic contigs in fasta format and retrieves a database of categorised gene clusters and cluster communities.
 
@@ -191,7 +191,7 @@ wget https://figshare.com/ndownloader/files/31247614 -O db_creation_data.tar.gz
 tar -xzvf db_creation_data.tar.gz
 ```
 
-##### DB-UPDATE
+#### DB-UPDATE
 
 The **DB-Update module** integrates your genomic/metagenomic contigs or genes to an existing GC database such as the agnostosDB dataset, which is stored in Figshare (https://doi.org/10.6084/m9.figshare.12459056) and publicly available for download. In case you cannot download the whole dataset, seen to the large size of many of the files, the workflow will download the necessary files for each step and it will then remove them. A description of the agnostosDB files can be found in the [AgnostosDB_README.md](AgnostosDB_README.md
 
@@ -248,7 +248,7 @@ Alternatively, you can run the update module integrating the new data into one o
     - Integration of 713 environmental genomes of unicellular plankton eukaryotes. The resulting DB contains 6,572,081 validated GCs and 341,655,294 genes.
 
 
-##### PROFILE-SEARCH
+#### PROFILE-SEARCH
 
 The **profile-search module** does not require an HPC environment and can be run on a local computer following the steps below and installing [MMseqs2](https://github.com/soedinglab/MMseqs2) in case you don't have it yet:
 
