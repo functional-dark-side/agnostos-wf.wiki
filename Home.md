@@ -87,6 +87,18 @@ To set up AGNOSTOS in your computer follow these steps:
 
   1. Note on MMseqs2: the program can be installed via conda, however the latest workflow version was tested using the version "9cc89aa594131293b8bc2e7a121e2ed412f0b931" and newer releases could affect the workflow performance and results.
 
+  2. Note on some R packages: the installation of the "maditr" and "valr" packages may fail. For the moment a quick solution to this issue is to call R from the workflow conda environment and manually install the two packages as follows:
+
+  `install.packages("maditr")`
+
+  and
+
+  ```
+  install.packages("BiocManager")
+  BiocManager::install("rtracklayer")
+  install.packages("valr")
+  ```
+
 3. Check that you have the required external DBs listed in the [config.yaml](https://github.com/functional-dark-side/agnostos-wf/blob/master/workflow/config.yaml) file (under "Databases"). In case you miss some of them, you can find the instructions for the download in the script [download_DBs.sh](https://github.com/functional-dark-side/agnostos-wf/blob/master/download_DBs.sh).
 If you want to download all needed databases at once run `sh download_DBs.sh` (Please note that this require about **350GB of space** and be patient, as this may take a while...).
 Alternatively, the DBs can be downloaded separately in the various steps and removed after use by specifying `db_mode: "memory"` in the [config.yaml](https://github.com/functional-dark-side/agnostos-wf/blob/master/workflow/config.yaml) file.
